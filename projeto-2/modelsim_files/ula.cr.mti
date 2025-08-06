@@ -1,0 +1,38 @@
+C:/Users/Wesley/Desktop/workspace/projeto-2/source/reg8_bits.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Wesley/Desktop/workspace/projeto-2/source/reg8_bits.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity reg8_bits
+-- Compiling architecture arch_1 of reg8_bits
+
+} {} {}} C:/Users/Wesley/Desktop/workspace/projeto-2/testbench/tb_ula.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Wesley/Desktop/workspace/projeto-2/testbench/tb_ula.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity tb_ula
+-- Compiling architecture arch_1 of tb_ula
+
+} {} {}} C:/Users/Wesley/Desktop/workspace/projeto-2/source/mux8_1.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Wesley/Desktop/workspace/projeto-2/source/mux8_1.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux8_1
+-- Compiling architecture arch_1 of mux8_1
+
+} {} {}} C:/Users/Wesley/Desktop/workspace/projeto-2/source/ula.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Wesley/Desktop/workspace/projeto-2/source/ula.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package NUMERIC_STD
+-- Compiling entity ula
+-- Compiling architecture arch_1 of ula
+
+} {} {}}

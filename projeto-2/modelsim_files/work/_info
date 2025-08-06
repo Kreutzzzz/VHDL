@@ -1,0 +1,185 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Wesley/Desktop/workspace/projeto-2/modelsim_files
+Emux8_1
+Z1 w1604790592
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 36
+R0
+Z4 8C:/Users/Wesley/Desktop/workspace/projeto-2/source/mux8_1.vhd
+Z5 FC:/Users/Wesley/Desktop/workspace/projeto-2/source/mux8_1.vhd
+l0
+Z6 L10 1
+VCooF=1]WJ^bGCKCeWACM71
+!s100 T82@midMLLZdY^gP3jkfU1
+Z7 OV;C;2020.1;71
+32
+Z8 !s110 1604795613
+!i10b 1
+Z9 !s108 1604795613.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Wesley/Desktop/workspace/projeto-2/source/mux8_1.vhd|
+Z11 !s107 C:/Users/Wesley/Desktop/workspace/projeto-2/source/mux8_1.vhd|
+!i113 1
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Aarch_1
+R2
+R3
+DEx4 work 6 mux8_1 0 22 CooF=1]WJ^bGCKCeWACM71
+!i122 36
+l27
+L24 28
+VRkn?^m07Nn<9cjo47>TRm3
+!s100 mz<kzgFcVD]@AfzPV1BhL1
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Ereg8_bits
+Z14 w1604708839
+R2
+R3
+!i122 37
+R0
+Z15 8C:/Users/Wesley/Desktop/workspace/projeto-2/source/reg8_bits.vhd
+Z16 FC:/Users/Wesley/Desktop/workspace/projeto-2/source/reg8_bits.vhd
+l0
+R6
+V3V9IMkQ@66?LaQ=aAWa`53
+!s100 mljReeM6h>i:H3nG?h5h^0
+R7
+32
+R8
+!i10b 1
+R9
+Z17 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Wesley/Desktop/workspace/projeto-2/source/reg8_bits.vhd|
+Z18 !s107 C:/Users/Wesley/Desktop/workspace/projeto-2/source/reg8_bits.vhd|
+!i113 1
+R12
+R13
+Aarch_1
+R2
+R3
+DEx4 work 9 reg8_bits 0 22 3V9IMkQ@66?LaQ=aAWa`53
+!i122 37
+l19
+L18 13
+VmAo2D^7bAI0Y@S7M7@mXL3
+!s100 UH1GB;lLl2lMQCo5`1WzI0
+R7
+32
+R8
+!i10b 1
+R9
+R17
+R18
+!i113 1
+R12
+R13
+Etb_ula
+Z19 w1604795602
+Z20 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z21 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+R2
+R3
+!i122 39
+R0
+Z22 8C:/Users/Wesley/Desktop/workspace/projeto-2/testbench/tb_ula.vhd
+Z23 FC:/Users/Wesley/Desktop/workspace/projeto-2/testbench/tb_ula.vhd
+l0
+R6
+V1D8z1Vm:AWc9BIlYT05191
+!s100 e8LO`Qm?PFI<?EPcKki1N3
+R7
+32
+R8
+!i10b 1
+R9
+Z24 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Wesley/Desktop/workspace/projeto-2/testbench/tb_ula.vhd|
+Z25 !s107 C:/Users/Wesley/Desktop/workspace/projeto-2/testbench/tb_ula.vhd|
+!i113 1
+R12
+R13
+Aarch_1
+R20
+R21
+R2
+R3
+Z26 DEx4 work 6 tb_ula 0 22 1D8z1Vm:AWc9BIlYT05191
+!i122 39
+l29
+Z27 L13 106
+V4nJgoKZYgj]0S=UWfU;A72
+!s100 Pa`Kdj7M81k8hC[Ki]Vej1
+R7
+32
+R8
+!i10b 1
+R9
+R24
+R25
+!i113 1
+R12
+R13
+Eula
+Z28 w1604791360
+Z29 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+R20
+R21
+R2
+R3
+!i122 38
+R0
+Z30 8C:/Users/Wesley/Desktop/workspace/projeto-2/source/ula.vhd
+Z31 FC:/Users/Wesley/Desktop/workspace/projeto-2/source/ula.vhd
+l0
+L12 1
+VDdDPGYTX>bP6Fi6BGJLG@3
+!s100 <PUAfA_EXh@FK?IJSQX152
+R7
+32
+R8
+!i10b 1
+R9
+Z32 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Wesley/Desktop/workspace/projeto-2/source/ula.vhd|
+Z33 !s107 C:/Users/Wesley/Desktop/workspace/projeto-2/source/ula.vhd|
+!i113 1
+R12
+R13
+Aarch_1
+R29
+R20
+R21
+R2
+R3
+DEx4 work 3 ula 0 22 DdDPGYTX>bP6Fi6BGJLG@3
+!i122 38
+l48
+L21 62
+V]4cWKNUoE;@CX:L=i9b?g2
+!s100 Uf<eJBRDI3kUfoYY;[cEZ2
+R7
+32
+R8
+!i10b 1
+R9
+R32
+R33
+!i113 1
+R12
+R13

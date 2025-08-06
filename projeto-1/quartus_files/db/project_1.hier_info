@@ -1,0 +1,80 @@
+|projeto
+i_SHL => combinacional:u_0.i_SHL
+i_LD => combinacional:u_0.i_LD
+i_SET => combinacional:u_0.i_SET
+i_CLR => combinacional:u_0.i_CLR
+i_SHL_IN => registrador:u_1.i_SHL_IN
+i_CLK => registrador:u_1.i_CLK
+i_I[0] => registrador:u_1.i_I[0]
+i_I[1] => registrador:u_1.i_I[1]
+i_I[2] => registrador:u_1.i_I[2]
+i_I[3] => registrador:u_1.i_I[3]
+i_I[4] => registrador:u_1.i_I[4]
+i_I[5] => registrador:u_1.i_I[5]
+i_I[6] => registrador:u_1.i_I[6]
+i_I[7] => registrador:u_1.i_I[7]
+o_Q[0] << registrador:u_1.o_Q[0]
+o_Q[1] << registrador:u_1.o_Q[1]
+o_Q[2] << registrador:u_1.o_Q[2]
+o_Q[3] << registrador:u_1.o_Q[3]
+o_Q[4] << registrador:u_1.o_Q[4]
+o_Q[5] << registrador:u_1.o_Q[5]
+o_Q[6] << registrador:u_1.o_Q[6]
+o_Q[7] << registrador:u_1.o_Q[7]
+
+
+|projeto|combinacional:u_0
+i_SHL => o_S.IN1
+i_LD => o_S.IN0
+i_LD => o_S.IN0
+i_SET => o_S.IN0
+i_SET => o_S.IN1
+i_SET => o_S.IN1
+i_CLR => o_S.IN1
+i_CLR => o_S.IN1
+i_CLR => o_S.IN1
+o_S[0] <= o_S.DB_MAX_OUTPUT_PORT_TYPE
+o_S[1] <= o_S.DB_MAX_OUTPUT_PORT_TYPE
+o_S[2] <= o_S.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|projeto|registrador:u_1
+i_SHL_IN => w_Q.DATAB
+i_CLK => w_Q[0].CLK
+i_CLK => w_Q[1].CLK
+i_CLK => w_Q[2].CLK
+i_CLK => w_Q[3].CLK
+i_CLK => w_Q[4].CLK
+i_CLK => w_Q[5].CLK
+i_CLK => w_Q[6].CLK
+i_CLK => w_Q[7].CLK
+i_I[0] => w_Q.DATAB
+i_I[1] => w_Q.DATAB
+i_I[2] => w_Q.DATAB
+i_I[3] => w_Q.DATAB
+i_I[4] => w_Q.DATAB
+i_I[5] => w_Q.DATAB
+i_I[6] => w_Q.DATAB
+i_I[7] => w_Q.DATAB
+i_S[0] => Equal0.IN2
+i_S[0] => Equal1.IN1
+i_S[0] => Equal2.IN2
+i_S[0] => Equal3.IN1
+i_S[1] => Equal0.IN1
+i_S[1] => Equal1.IN2
+i_S[1] => Equal2.IN1
+i_S[1] => Equal3.IN0
+i_S[2] => Equal0.IN0
+i_S[2] => Equal1.IN0
+i_S[2] => Equal2.IN0
+i_S[2] => Equal3.IN2
+o_Q[0] <= w_Q[0].DB_MAX_OUTPUT_PORT_TYPE
+o_Q[1] <= w_Q[1].DB_MAX_OUTPUT_PORT_TYPE
+o_Q[2] <= w_Q[2].DB_MAX_OUTPUT_PORT_TYPE
+o_Q[3] <= w_Q[3].DB_MAX_OUTPUT_PORT_TYPE
+o_Q[4] <= w_Q[4].DB_MAX_OUTPUT_PORT_TYPE
+o_Q[5] <= w_Q[5].DB_MAX_OUTPUT_PORT_TYPE
+o_Q[6] <= w_Q[6].DB_MAX_OUTPUT_PORT_TYPE
+o_Q[7] <= w_Q[7].DB_MAX_OUTPUT_PORT_TYPE
+
+
